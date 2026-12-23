@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>旺影官网_影视拍摄制作服务_品牌宣传片拍摄公司</title>
+<meta name="description" content="旺影官网是专注影视拍摄与品牌宣传片制作的专业影像机构，提供企业宣传片、短视频拍摄、TVC广告片与影视后期服务，覆盖全国多城拍摄。">
+<meta name="keywords" content="旺影官网,影视拍摄,宣传片制作,短视频拍摄,TVC广告片">
+<meta name="author" content="旺影">
+<meta property="og:title" content="旺影官网_影视拍摄制作服务_品牌宣传片拍摄公司">
+<meta property="og:description" content="旺影官网专注品牌宣传片、TVC广告片与短视频拍摄制作，全流程影像服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.wangying-official.cn/">
+<style>
+:root{
+  --brand:#0f5c6b;
+  --brand-2:#15807f;
+  --brand-soft:#e3f1f1;
+  --accent:#e08a1e;
+  --ink:#12232e;
+  --ink-2:#3c5561;
+  --line:#d7e3e6;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,92,107,.10);
+  --shadow-lg:0 14px 40px rgba(15,92,107,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+h1,h2,h3{line-height:1.35;color:var(--ink);letter-spacing:.2px}
+h2{font-size:clamp(1.5rem,2.4vw,2.1rem);margin:0 0 .6rem}
+h3{font-size:clamp(1.08rem,1.5vw,1.3rem);margin:0 0 .5rem}
+p{margin:0 0 1rem}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-2);background:var(--brand-soft);padding:.28rem .7rem;border-radius:999px;margin-bottom:.8rem;font-weight:600;
+}
+.muted{color:var(--ink-2)}
+
+/* 顶部 */
+.topbar{background:var(--ink);color:#cfe3e6;font-size:.82rem;padding:.35rem 0}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;color:var(--brand);letter-spacing:.5px}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;box-shadow:var(--shadow);flex:0 0 auto;
+}
+.nav-list{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-list a{padding:.5rem .75rem;border-radius:9px;color:var(--ink);font-weight:600;font-size:.95rem;transition:.25s}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav-list a.active{color:#fff;background:var(--brand)}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.62rem 1.15rem;border-radius:10px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;cursor:pointer;transition:.25s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:9px;padding:.45rem .6rem;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.25s}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0b4652 0%,#0f5c6b 45%,#15807f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(224,138,30,.30),transparent 46%),radial-gradient(circle at 12% 88%,rgba(255,255,255,.14),transparent 42%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center;padding:clamp(2.6rem,7vw,5rem) 0}
+.hero h1{color:#fff;font-size:clamp(1.85rem,4.1vw,3rem);margin:0 0 1rem;letter-spacing:1px}
+.hero h1 em{font-style:normal;color:#ffd08a}
+.hero p.lead{color:#dceff1;font-size:clamp(1rem,1.4vw,1.12rem);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.hero .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.hero .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;border-color:#fff}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,2.4vw,1.9rem);color:#ffd08a;line-height:1.2}
+.hero-stats div span{font-size:.86rem;color:#c5e0e3}
+.hero-visual{border-radius:20px;overflow:hidden;box-shadow:0 22px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.22)}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* 通用网格 */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-2)}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-size:1.2rem;margin-bottom:.85rem;font-weight:700;
+}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-size:.9rem;font-weight:600;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  padding:.5rem .85rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;
+  min-width:190px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(21,128,127,.16);outline:none}
+
+.work-card{overflow:hidden;padding:0}
+.work-card figure{margin:0;position:relative;overflow:hidden}
+.work-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.work-card:hover img{transform:scale(1.06)}
+.work-card .tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(15,92,107,.9);color:#fff;font-size:.76rem;
+  padding:.22rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.work-card .body{padding:1.1rem 1.2rem 1.3rem}
+.work-card .meta{font-size:.83rem;color:var(--ink-2);display:flex;gap:.9rem;flex-wrap:wrap;margin-top:.6rem}
+.empty-tip{display:none;padding:1.2rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* 流程 */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.timeline .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;transition:.28s}
+.timeline .step:hover{border-color:var(--brand-2);box-shadow:var(--shadow-lg);transform:translateY(-5px)}
+.timeline .step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;margin-bottom:.75rem;
+}
+
+/* 数据条 */
+.stats-band{background:linear-gradient(120deg,#0d4c58,#15807f);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+.stats-band strong{display:block;font-size:clamp(1.6rem,3.2vw,2.4rem);color:#ffd08a;line-height:1.15}
+.stats-band span{font-size:.9rem;color:#cde5e8}
+
+/* 评价 */
+.quote{position:relative}
+.quote::before{content:"“";position:absolute;top:-.35rem;left:-.2rem;font-size:2.6rem;color:var(--brand-soft);font-family:Georgia,serif}
+.quote p{position:relative;z-index:1;font-style:normal}
+.who{display:flex;align-items:center;gap:.7rem;margin-top:1rem}
+.who .av{width:42px;height:42px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.who b{display:block;font-size:.92rem}
+.who span{font-size:.8rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq + .faq{margin-top:.7rem}
+.faq button{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-family:inherit;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq button:hover{background:var(--brand-soft)}
+.faq .sign{color:var(--brand);font-weight:800;transition:transform .25s}
+.faq button[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq .panel{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq .panel p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* 文章/动态 */
+.post{display:grid;grid-template-columns:132px 1fr;gap:1.1rem;padding:1.15rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);transition:.28s}
+.post:hover{border-color:var(--brand-2);box-shadow:var(--shadow-lg);transform:translateY(-4px)}
+.post img{border-radius:10px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.post .date{font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:.04em}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.34rem .8rem;border-radius:999px;font-size:.84rem;font-family:inherit;cursor:pointer;transition:.22s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft)}
+.act.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#0f5c6b,#15807f);color:#fff;border-radius:20px;
+  padding:clamp(1.8rem,4.5vw,3.2rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#d6ecee}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+
+/* footer */
+footer.site{background:#0b3540;color:#bcd8dc;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:clamp(2rem,5vw,3.6rem)}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer.site a{color:#bcd8dc}
+footer.site a:hover{color:#ffd08a}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:clamp(1.2rem,3vw,2.4rem)}
+.foot-list{list-style:none;padding:0;margin:0;font-size:.92rem}
+.foot-list li{margin-bottom:.5rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.83rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 悬浮 */
+.float-btns{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:column;gap:.55rem;z-index:70}
+.float-btns button{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);
+  font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);transition:.25s;font-family:inherit;
+}
+.float-btns button:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+#toTop{opacity:0;pointer-events:none}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* toast / modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+  box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(10,32,38,.55);display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;padding:1.6rem;width:min(560px,94vw);max-height:88vh;overflow:auto;
+  box-shadow:0 24px 70px rgba(0,0,0,.35);animation:pop .28s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{margin-top:0}
+.modal-box input,.modal-box textarea,.modal-box select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.94rem;
+  margin-bottom:.85rem;background:#fff;color:var(--ink);
+}
+.modal-box textarea{min-height:100px;resize:vertical}
+.modal-close{float:right;border:0;background:var(--brand-soft);color:var(--brand);border-radius:8px;width:32px;height:32px;cursor:pointer;font-size:1rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .grid-4,.timeline,.stats-band{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem .9rem 1rem;gap:.1rem;
+    box-shadow:0 16px 32px rgba(15,92,107,.14);display:none;
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.7rem .8rem}
+  .nav-cta{display:none}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr}
+  .stats-band{grid-template-columns:1fr 1fr}
+  .post{grid-template-columns:1fr}
+  .post img{aspect-ratio:16/9}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>旺影官网 · 全流程影视拍摄与品牌影像制作</span>
+    <span>服务热线：400-816-6688 · 全国 12 城拍摄团队</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#home" aria-label="旺影官网 首页">
+      <span class="mark" aria-hidden="true">旺</span>旺影官网
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navList">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#services">拍摄服务</a></li>
+        <li><a href="#works">案例作品</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#news">影像动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <button class="btn btn-primary nav-cta" data-open="quote">预约拍摄</button>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">影视拍摄 · 品牌影像</span>
+        <h1>旺影官网：用镜头讲好每一个<em>品牌故事</em></h1>
+        <p class="lead">旺影官网是一家专注品牌影像的专业影视拍摄机构，长期为企业提供宣传片拍摄、TVC广告片制作、短视频拍摄与影视后期包装服务。从创意策划、分镜脚本、实地勘景到后期调色与成片交付，一支稳定的创作团队贯穿全流程，让影像既有表达力，也能真正服务于传播目标。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看案例作品</a>
+          <a class="btn btn-ghost" href="#contact">获取拍摄报价</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12年</strong><span>影视制作经验</span></div>
+          <div><strong>1800+</strong><span>交付影像成片</span></div>
+          <div><strong>12城</strong><span>拍摄执行网络</span></div>
+          <div><strong>4K/8K</strong><span>电影级摄制标准</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1000&q=70"
+             alt="旺影官网影视拍摄团队在户外用电影摄影机拍摄品牌宣传片" loading="eager" width="1000" height="750">
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务 -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">拍摄服务</span>
+        <h2>一家懂传播的影视拍摄公司</h2>
+        <p class="muted">旺影官网把影视拍摄拆解为可被管理的节点：创意方向、镜头语言、拍摄执行、后期质感。每一个环节都由固定岗位负责，避免项目在交接中失真。无论是一次品牌宣传片拍摄，还是一支需要更高完成度的TVC广告片，都能在同一条流程里被稳稳推进。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>企业宣传片拍摄</h3>
+          <p>面向企业形象、园区车间、技术实力的影像表达。前期深入访谈，找到能代表企业的真实场景与人物，用纪录与造型结合的方式，完成一支经得起反复播放的影视拍摄作品。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>TVC广告片制作</h3>
+          <p>从品类洞察到画面风格的一体化创作，包含分镜设计、灯光方案、场景美术与演员试镜。旺影官网在预算内优先保证视觉记忆点，让广告片在投放环境里具备辨识度。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>短视频拍摄代运营</h3>
+          <p>面向抖音、视频号、小红书的短视频拍摄需求，提供选题脚本、批量拍摄、剪辑与字幕包装。按月节奏输出，让内容更新更稳定，也更容易沉淀品牌的影像表达规范。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>产品与电商影像</h3>
+          <p>珠宝、家居、数码、食品等品类的产品影像拍摄，配合棚内布光与微距镜头，突出材质与结构细节，直接服务于详情页与广告投放的转化场景。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>纪实活动与人物专访</h3>
+          <p>发布会、年会、论坛与人物访谈的现场拍摄，多机位同步记录，后期完成精剪与字幕校对，保留现场的完整信息与情绪，适合用于纪实传播与内部资料留存。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>影视后期与调色包装</h3>
+          <p>提供剪辑、调色、动态图形、字幕与音效混音。影视拍摄得到的素材在后期完成质感统一，色彩与节奏服务于品牌调性，而不是单纯追求炫技特效。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section class="section" id="works" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">案例作品</span>
+        <h2>近期影视拍摄案例</h2>
+        <p class="muted">以下作品覆盖品牌宣传片、TVC广告片、短视频拍摄与纪实影像等方向，可按类型筛选，也可以直接搜索项目名称与行业关键词，快速找到与自身需求接近的影视拍摄参考。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="案例类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="brand" aria-pressed="false">品牌宣传片</button>
+        <button class="chip" data-filter="tvc" aria-pressed="false">TVC广告片</button>
+        <button class="chip" data-filter="short" aria-pressed="false">短视频</button>
+        <button class="chip" data-filter="doc" aria-pressed="false">纪实影像</button>
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="搜索案例名称或行业" aria-label="搜索案例">
+          <button class="btn btn-ghost" id="workClear">清空</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card work-card" data-cat="brand" data-key="云岭机床 工业 品牌宣传片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1581091870622-1a0e0d51e3b1?auto=format&fit=crop&w=800&q=70" alt="云岭机床品牌宣传片拍摄现场，工业车间内的摄影机与灯光设备" loading="lazy" width="800" height="500">
+            <span class="tag">品牌宣传片</span>
+          </figure>
+          <div class="body">
+            <h3>云岭机床 · 精工十年</h3>
+            <p class="muted">以机械加工车间的真实工序为主线，三机位拍摄配合运动镜头，呈现制造企业的技术厚度与匠人气质。</p>
+            <div class="meta"><span>工业制造</span><span>4K 成片</span><span>3 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="tvc" data-key="沐光饮料 食品 TVC广告片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=70" alt="沐光饮料TVC广告片拍摄用饮料瓶与冰块布光场景" loading="lazy" width="800" height="500">
+            <span class="tag">TVC广告片</span>
+          </figure>
+          <div class="body">
+            <h3>沐光饮料 · 夏日第一口</h3>
+            <p class="muted">棚内高速摄影捕捉气泡与凝露细节，搭配实景日光段落，完成一支节奏轻快的饮品广告片拍摄。</p>
+            <div class="meta"><span>食品饮料</span><span>高速摄影</span><span>30 秒</span></div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="short" data-key="青禾民宿 文旅 短视频拍摄">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=800&q=70" alt="青禾民宿短视频拍摄中的室内空间镜头，暖色灯光与木质家具" loading="lazy" width="800" height="500">
+            <span class="tag">短视频</span>
+          </figure>
+          <div class="body">
+            <h3>青禾民宿 · 山里的一天</h3>
+            <p class="muted">一次性拍摄六支竖版短视频，覆盖早餐、午后与夜灯三个时段，形成可持续更新的内容素材库。</p>
+            <div class="meta"><span>文旅民宿</span><span>竖版</span><span>6 条</span></div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="doc" data-key="和润医院 医疗 纪实录播">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=70" alt="和润医院纪实录播拍摄中医护人员在走廊交流的真实场景" loading="lazy" width="800" height="500">
+            <span class="tag">纪实影像</span>
+          </figure>
+          <div class="body">
+            <h3>和润医院 · 走廊里的时间</h3>
+            <p class="muted">连续十天的纪实拍摄，用轻量设备进入真实工作场景，保留医护与患者之间的自然交流。</p>
+            <div class="meta"><span>医疗健康</span><span>纪录片</span><span>8 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="brand" data-key="知白家居 家居 品牌宣传片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=70" alt="知白家居品牌宣传片拍摄中的客厅场景，自然光与布艺沙发" loading="lazy" width="800" height="500">
+            <span class="tag">品牌宣传片</span>
+          </figure>
+          <div class="body">
+            <h3>知白家居 · 留白的生活</h3>
+            <p class="muted">以自然光与缓慢推移的镜头语言，呈现家居产品的比例与材质，最终成片用于展厅与线上渠道。</p>
+            <div class="meta"><span>家居生活</span><span>自然光</span><span>2 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="tvc" data-key="星驰智能 科技 TVC广告片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=70" alt="星驰智能TVC广告片拍摄中的科技产品特写与冷调光影" loading="lazy" width="800" height="500">
+            <span class="tag">TVC广告片</span>
+          </figure>
+          <div class="body">
+            <h3>星驰智能 · 一步之遥</h3>
+            <p class="muted">产品动作设计与动态图形结合，用较克制的视觉语言完成科技产品的功能传达，适合信息流投放。</p>
+            <div class="meta"><span>科技数码</span><span>动态图形</span><span>45 秒</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的案例，试试更换关键词或切换筛选类型。</p>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">制作流程</span>
+        <h2>影视拍摄的四段式制作流程</h2>
+        <p class="muted">旺影官网把一个完整的影视拍摄项目拆成四个可验证的阶段，每个阶段都有明确的交付物与确认节点，让客户始终知道项目走到哪一步。</p>
+      </div>
+      <div class="timeline">
+        <div class="step">
+          <h3>需求沟通与创意方向</h3>
+          <p>了解传播目标、使用场景与预算区间，输出创意方向与影像调性说明，并给出可执行的拍摄周期建议。</p>
+        </div>
+        <div class="step">
+          <h3>脚本与分镜设计</h3>
+          <p>完善脚本对白与旁白文案，绘制关键分镜，确定镜头景别、运动方式与灯光基调，形成拍摄执行清单。</p>
+        </div>
+        <div class="step">
+          <h3>现场拍摄执行</h3>
+          <p>完成勘景、场地协调、道具与演员准备。现场由导演、摄影、灯光、录音分工协作，同步备份素材。</p>
+        </div>
+        <div class="step">
+          <h3>后期剪辑与交付</h3>
+          <p>粗剪确认结构，再进入精剪、调色、动效与混音。按平台需求输出横版、竖版与字幕版本，一次交付到位。</p>
+        </div>
+      </div>
+
+      <div class="stats-band" style="margin-top:2.4rem">
+        <div><strong>98.6%</strong><span>项目按期交付率</span></div>
+        <div><strong>72小时</strong><span>粗剪初版反馈</span></div>
+        <div><strong>3轮</strong><span>后期精修包含轮次</span></div>
+        <div><strong>全流程</strong><span>专职项目经理跟进</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评价 -->
+  <section class="section" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">客户评价</span>
+        <h2>他们这样评价旺影官网</h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card quote">
+          <p>“第一次做企业宣传片拍摄，最担心的是拍出来不像自己。旺影官网前期聊得很细，把我们车间里的老师傅放进了片子，成片播出后客户反响很好。”</p>
+          <div class="who">
+            <img class="av" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="云岭机床品牌负责人张先生头像" loading="lazy" width="120" height="120">
+            <div><b>张先生</b><span>云岭机床 品牌负责人</span></div>
+          </div>
+        </article>
+        <article class="card quote">
+          <p>“TVC广告片拍摄周期紧，他们把分镜和灯光方案提前做得很扎实，现场几乎没有反复。拍摄氛围也很松弛，演员状态自然。”</p>
+          <div class="who">
+            <img class="av" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="沐光饮料市场总监李女士头像" loading="lazy" width="120" height="120">
+            <div><b>李女士</b><span>沐光饮料 市场总监</span></div>
+          </div>
+        </article>
+        <article class="card quote">
+          <p>“短视频拍摄按季度合作，每条片的风格统一又有变化。最省心的是素材归档规范，后续二次剪辑不需要重新沟通理解。”</p>
+          <div class="who">
+            <img class="av" src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&w=120&q=70" alt="青禾民宿主理人陈先生头像" loading="lazy" width="120" height="120">
+            <div><b>陈先生</b><span>青禾民宿 主理人</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态 -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影像动态</span>
+        <h2>影视拍摄观察与资讯</h2>
+        <p class="muted">记录旺影官网在影视拍摄一线的观察、设备更新与项目动态，也分享品牌影像传播的实践经验。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=400&q=70" alt="摄影机与镜头组件的影视拍摄器材资料图" loading="lazy" width="400" height="400">
+          <div>
+            <span class="date">2026-11-18</span>
+            <h3>影视拍摄中，如何用镜头语言降低沟通成本</h3>
+            <p class="muted">在品牌宣传片拍摄中，镜头语言本身就是一种说服方式。景别的选择、运动的方向与节奏的快慢，都会影响观众对一家企业的第一判断。与其堆砌素材，不如让每一个镜头承担明确的信息任务。</p>
+            <div class="actions">
+              <button class="act" data-like="1">👍 点赞 <b data-count="86">86</b></button>
+              <button class="act" data-fav="1">☆ 收藏</button>
+              <button class="act" data-copy="1">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=400&q=70" alt="电影拍摄现场的分镜脚本与场记板影视拍摄准备画面" loading="lazy" width="400" height="400">
+          <div>
+            <span class="date">2026-10-27</span>
+            <h3>TVC广告片拍摄中，为什么要坚持先做分镜</h3>
+            <p class="muted">分镜不是形式主义。它把文字脚本翻译成可执行的画面清单，让导演、摄影与灯光在同一套语言里工作。TVC广告片拍摄周期通常压缩到一到两天，前期分镜越完整，现场试错成本就越低。</p>
+            <div class="actions">
+              <button class="act" data-like="2">👍 点赞 <b data-count="64">64</b></button>
+              <button class="act" data-fav="2">☆ 收藏</button>
+              <button class="act" data-copy="2">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=400&q=70" alt="短视频拍摄使用的稳定器与手机拍摄设备现场" loading="lazy" width="400" height="400">
+          <div>
+            <span class="date">2026-09-30</span>
+            <h3>短视频拍摄如何保持品牌调性的一致</h3>
+            <p class="muted">短视频更新频率高，很容易越拍越散。旺影官网建议在项目之初就确定色温区间、构图习惯、字幕样式与音乐库范围，形成一份可复用的小型视觉规范，让每次短视频拍摄都落在同一个体系里。</p>
+            <div class="actions">
+              <button class="act" data-like="3">👍 点赞 <b data-count="52">52</b></button>
+              <button class="act" data-fav="3">☆ 收藏</button>
+              <button class="act" data-copy="3">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=400&q=70" alt="影视后期调色使用两台显示器进行人工校对的工作场景" loading="lazy" width="400" height="400">
+          <div>
+            <span class="date">2026-09-08</span>
+            <h3>后期调色，决定影像的专业观感</h3>
+            <p class="muted">影视拍摄得到的原始素材只是半成品，统一色调才能让镜头之间自然衔接。工业题材通常偏冷灰以强化结构感，生活方式题材更偏向柔和暖调，调色方向应与品牌定位保持一致。</p>
+            <div class="actions">
+              <button class="act" data-like="4">👍 点赞 <b data-count="41">41</b></button>
+              <button class="act" data-fav="4">☆ 收藏</button>
+              <button class="act" data-copy="4">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于影视拍摄与旺影官网的问答</h2>
+      </div>
+
+      <div class="faq">
+        <button aria-expanded="false">一支企业宣传片拍摄通常需要多长时间？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="panel"><p>一般项目在创意确认后，前期策划与脚本分镜约需 5 到 7 个工作日，现场拍摄按场景复杂度安排 1 至 3 天，后期制作含三轮精修约 7 至 12 个工作日。整体周期通常在 3 至 5 周之间，加急项目可压缩制作节点。</p></div>
+      </div>
+      <div class="faq">
+        <button aria-expanded="false">旺影官网的拍摄报价是如何构成的？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="panel"><p>影视拍摄报价主要由创意策划、导演与摄影团队、器材与灯光、场地美术、演员与配音、后期制作六部分构成。旺影官网会按使用场景与投放平台给出分档方案，并标明每项明细，方便客户根据传播目标调整配置。</p></div>
+      </div>
+      <div class="faq">
+        <button aria-expanded="false">外地拍摄是否支持？需要额外费用吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="panel"><p>支持。旺影官网在 12 个城市设有执行资源，可选择本地团队执行或从中心团队外派。外地影视拍摄涉及差旅与场地协调费用，会在报价阶段一次性明确，不在项目过程中追加。</p></div>
+      </div>
+      <div class="faq">
+        <button aria-expanded="false">短视频拍摄可以只做单条吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="panel"><p>可以。单条短视频拍摄同样包含脚本、现场执行与基础后期。不过从成本效率看，同场景批量拍摄可以显著摊薄前期与搭建成本，多数客户会选择一次拍摄四到六条，按节奏分批发布。</p></div>
+      </div>
+      <div class="faq">
+        <button aria-expanded="false">成片版权与素材归属如何约定？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="panel"><p>项目合同中会明确成片的使用范围与授权期限，客户在约定范围内拥有完整使用权。原始拍摄素材的归档与备份由旺影官网负责保管，后续如需二次剪辑，可直接调取素材并另行核算后期费用。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>准备开始一次影视拍摄？</h2>
+          <p>告诉我们你的行业、传播目标与期望上线时间，旺影官网会在一个工作日内给出方向建议与初步预算区间。也可以直接提交需求表单，由项目经理与您对接具体方案。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-open="quote">提交拍摄需求</button>
+            <button class="btn btn-ghost" data-open="report">反馈与举报</button>
+          </div>
+        </div>
+        <div class="card" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3);color:#e6f4f5;box-shadow:none">
+          <h3 style="color:#fff">联系信息</h3>
+          <p style="margin:.2rem 0">服务热线：400-816-6688</p>
+          <p style="margin:.2rem 0">商务邮箱：bd@wangying-official.cn</p>
+          <p style="margin:.2rem 0">工作时间：周一至周六 09:00–19:00</p>
+          <p style="margin:.2rem 0">拍摄基地：上海、北京、广州、成都等 12 城</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>旺影官网</h3>
+        <p style="font-size:.92rem">旺影官网是一家专注品牌影像的影视拍摄机构，业务覆盖企业宣传片拍摄、TVC广告片制作、短视频拍摄与影视后期包装，以可管理的流程为客户提供稳定的影视拍摄服务。</p>
+      </div>
+      <div>
+        <h3>服务项目</h3>
+        <ul class="foot-list">
+          <li><a href="#services">企业宣传片拍摄</a></li>
+          <li><a href="#services">TVC广告片制作</a></li>
+          <li><a href="#services">短视频拍摄</a></li>
+          <li><a href="#services">影视后期调色</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="foot-list">
+          <li><a href="#works">案例作品</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#news">影像动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作方式</h3>
+        <ul class="foot-list">
+          <li>单项目影视拍摄</li>
+          <li>季度短视频拍摄合作</li>
+          <li>年度品牌影像托管</li>
+          <li><button class="act" data-copy="footer" style="margin-top:.4rem">复制官网链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 旺影官网 · 影视拍摄与品牌影像制作</span>
+      <span>关键词：旺影官网 影视拍摄 宣传片制作 短视频拍摄 TVC广告片</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-btns">
+  <button id="toTop" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 需求弹窗 -->
+<div class="modal" id="modal-quote" role="dialog" aria-modal="true" aria-labelledby="quoteTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close aria-label="关闭弹窗">✕</button>
+    <h3 id="quoteTitle">提交拍摄需求</h3>
+    <p class="muted" style="font-size:.9rem">填写基本信息，旺影官网项目经理将在一个工作日内联系您。</p>
+    <input type="text" id="qName" placeholder="您的称呼" aria-label="您的称呼">
+    <input type="text" id="qCompany" placeholder="公司或品牌名称" aria-label="公司或品牌名称">
+    <select id="qType" aria-label="拍摄类型">
+      <option>企业宣传片拍摄</option>
+      <option>TVC广告片制作</option>
+      <option>短视频拍摄</option>
+      <option>影视后期与调色</option>
+    </select>
+    <textarea id="qMsg" placeholder="简单描述项目背景、使用场景与期望上线时间" aria-label="需求描述"></textarea>
+    <button class="btn btn-primary" id="qSubmit">提交需求</button>
+  </div>
+</div>
+
+<!-- 举报/反馈弹窗 -->
+<div class="modal" id="modal-report" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close aria-label="关闭弹窗">✕</button>
+    <h3 id="reportTitle">反馈与举报</h3>
+    <p class="muted" style="font-size:.9rem">如发现页面信息错误或案例内容问题，欢迎告知，我们会尽快核实处理。</p>
+    <select id="rType" aria-label="反馈类型">
+      <option>案例信息有误</option>
+      <option>内容侵权投诉</option>
+      <option>页面功能异常</option>
+      <option>其他建议</option>
+    </select>
+    <textarea id="rMsg" placeholder="请描述具体情况" aria-label="反馈内容"></textarea>
+    <button class="btn btn-primary" id="rSubmit">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navList = document.getElementById('navList');
+  burger.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(navList.querySelectorAll('a'), function(a){
+        a.classList.remove('active');
+      });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 案例筛选与搜索 */
+  var chips = document.querySelectorAll('.chip[data-filter]');
+  var cards = document.querySelectorAll('#workGrid .work-card');
+  var search = document.getElementById('workSearch');
+  var clearBtn = document.getElementById('workClear');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    Array.prototype.forEach.call(cards, function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var keyOk = !kw || card.dataset.key.toLowerCase().indexOf(kw) > -1 || card.textContent.toLowerCase().indexOf(kw) > -1;
+      var show = catOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  Array.prototype.forEach.call(chips, function(chip){
+    chip.addEventListener('click', function(){
+      Array.prototype.forEach.call(chips, function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    search.value = '';
+    Array.prototype.forEach.call(chips, function(c){ c.setAttribute('aria-pressed','false'); });
+    chips[0].setAttribute('aria-pressed','true');
+    currentFilter = 'all';
+    applyFilter();
+    search.focus();
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 点赞与收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-like]'), function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('b');
+      var on = btn.classList.toggle('on');
+      var base = parseInt(num.getAttribute('data-base') || num.textContent, 10);
+      num.setAttribute('data-base', base);
+      num.textContent = on ? base + 1 : base;
+      toast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-fav]'), function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.innerHTML = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text, tip){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast(tip); }, function(){ toast('复制失败，请手动复制'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast(tip); }catch(e){ toast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-copy]'), function(btn){
+    btn.addEventListener('click', function(){
+      copyText(location.href.split('#')[0], '链接已复制到剪贴板');
+    });
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq button'), function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.style.maxHeight = open ? '0px' : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById('modal-' + id);
+    if(m) m.classList.add('open');
+  }
+  function closeModals(){
+    Array.prototype.forEach.call(document.querySelectorAll('.modal'), function(m){ m.classList.remove('open'); });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-open]'), function(btn){
+    btn.addEventListener('click', function(){ openModal(btn.dataset.open); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-close]'), function(btn){
+    btn.addEventListener('click', closeModals);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.modal'), function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModals(); });
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModals(); });
+
+  /* 表单提交反馈 */
+  var qSubmit = document.getElementById('qSubmit');
+  qSubmit.addEventListener('click', function(){
+    var name = document.getElementById('qName').value.trim();
+    var company = document.getElementById('qCompany').value.trim();
+    if(!name || !company){
+      toast('请填写称呼与公司名称');
+      return;
+    }
+    closeModals();
+    toast('需求已提交，项目经理将尽快与您联系');
+    document.getElementById('qName').value = '';
+    document.getElementById('qCompany').value = '';
+    document.getElementById('qMsg').value = '';
+  });
+
+  var rSubmit = document.getElementById('rSubmit');
+  rSubmit.addEventListener('click', function(){
+    var msg = document.getElementById('rMsg').value.trim();
+    if(!msg){
+      toast('请填写反馈内容');
+      return;
+    }
+    closeModals();
+    toast('反馈已提交，感谢您的耐心');
+    document.getElementById('rMsg').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* JSON-LD 结构化数据 */
+  var ld = {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"Organization",
+        "name":"旺影官网",
+        "alternateName":"旺影影视",
+        "url":"https://www.wangying-official.cn/",
+        "description":"旺影官网是专注影视拍摄与品牌影像制作的专业机构，提供企业宣传片拍摄、TVC广告片制作、短视频拍摄与影视后期服务。",
+        "telephone":"400-816-6688",
+        "email":"bd@wangying-official.cn",
+        "areaServed":["上海","北京","广州","成都","杭州","南京","武汉","西安","深圳","苏州","天津","青岛"]
+      },
+      {
+        "@type":"WebSite",
+        "name":"旺影官网",
+        "url":"https://www.wangying-official.cn/",
+        "inLanguage":"zh-CN",
+        "description":"影视拍摄、宣传片制作、TVC广告片与短视频拍摄服务"
+      }
+    ]
+  };
+  var script = document.createElement('script');
+  script.type = 'application/ld+json';
+  script.textContent = JSON.stringify(ld);
+  document.head.appendChild(script);
+
+})();
+</script>
+</body>
+</html>
